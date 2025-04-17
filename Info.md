@@ -12,7 +12,7 @@
 ![image](https://github.com/user-attachments/assets/9b5e4328-7255-4bee-bf17-f03cafb7accd) 
 ### Диаграмма классов клиент
 ### Use case
-![image](https://github.com/user-attachments/assets/80684a2e-3f2c-4ee9-a01c-9840de00363c)
+![image](https://github.com/user-attachments/assets/c5131c15-fa56-4488-bf44-dd9a8e17cf95)
 ### Структура git
 ## Ход работы
 ### 10.04 - 17.04
