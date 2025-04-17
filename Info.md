@@ -9,8 +9,9 @@
 * Истомина Елизавета Алексеевна
 ## Документация
 ### Диаграмма классов сервер
-![image](https://github.com/user-attachments/assets/9b5e4328-7255-4bee-bf17-f03cafb7accd) 
+![image](https://github.com/user-attachments/assets/ee11c9a8-0723-4844-9a79-259e0f11a242)
 ### Диаграмма классов клиент
+![image](https://github.com/user-attachments/assets/0989b4aa-e6a6-4f7c-8e87-7b40ed62ba10)
 ### Use case
 ![image](https://github.com/user-attachments/assets/c5131c15-fa56-4488-bf44-dd9a8e17cf95)
 ### Структура git
