@@ -15,7 +15,7 @@
 ### Use case
 ![image](https://github.com/user-attachments/assets/c5131c15-fa56-4488-bf44-dd9a8e17cf95)
 ### Структура git
-![image](https://github.com/user-attachments/assets/b3e2266e-f8b5-4651-9f83-a09aa7e77c0f)
+![](https://raw.githubusercontent.com/Dyamgrs/TechProgYamgSkrynIst/d2fbbea2c7119d61ef68695b002ecc50612b7e63/GitStructure.drawio.svg)
 ## Ход работы
 ### 10.04 - 17.04
 1. Ямгурсина Д. Создание репозитория GitHub. Wiki.
